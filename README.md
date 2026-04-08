@@ -9,7 +9,7 @@ This project simulates projectile motion using Python, incorporating real-world 
 - Real-time animation using Matplotlib
 - Numerical simulation (not just formulas)
 
-## Technologies Used
+## packages Used
 - Python
 - NumPy
 - Matplotlib
@@ -19,9 +19,9 @@ This project simulates projectile motion using Python, incorporating real-world 
    pip install numpy matplotlib
 
 2. Run the file:
-   python projectile.py
+   projectile.py
 
 ## What I Learned
-- Physics simulation using numerical methods
-- Data visualization
+- Physics simulation using numerical methods in programming 
+- Data visualization using python 
 - Combining physics with programming
